@@ -1,0 +1,22 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.spec
+out/
+
+# User secrets / Switch files (NEVER commit personal DeviceId or PRODINFO!)
+device_id.txt
+PRODINFO
+*prodinfo*
+*PRODINFO*
+package3
+exosphere.bin
+exosphere_patched.bin
+*.bin
+*.keys
+*.zip
